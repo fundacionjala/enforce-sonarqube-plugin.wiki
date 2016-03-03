@@ -6,5 +6,7 @@ public class Book {
 }
 ```
 Generates the following expression tree:
+
 ![AST Node](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/ast.png)
+
 Note that each node has the value of the first child node.
