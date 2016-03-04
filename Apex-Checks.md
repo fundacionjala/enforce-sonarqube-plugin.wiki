@@ -10,6 +10,33 @@ Each rule has a number of details that help the user to resolve the error, for e
 ![Rules details](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/custom-rule.png)
 
 # How to create a custom rule
+## Create unit test
+To test checks **SourceFile** instance is needed. The **ApexAstScanner.scanFile** method used to create a SourceFile from a File and a Check.
+``` java
+@Test
+public void testCustomCheck() {
+    File file = new File("src/test/resources/checks/Book.cls");
+    CustomCheck customCheck = new CustomCheck();
+    SourceFile sourceFile = ApexAstScanner.scanFile(file, customCheck);
+    ...
+}
+```
+
+Now it verified that there is a violation in a particular line by **CheckMessagesVerifier.verify** method.
+``` java
+@Test
+public void testCustomCheck() {
+    ...
+    CheckMessagesVerifier.verify(sourceFile.getCheckMessages())
+                .next().atLine(2).withMessage(ERROR_MESSAGE)
+                .next().atLine(5).withMessage(ERROR_MESSAGE)
+                .noMore();
+}
+```
+> **ERROR_MESSAGE** must be equal to that of violation message issued by custom check
+
+> **noMore()** method is used when there is no more checks at source.
+
 ## Extends of SquedChecks\<Grammar\>
 To create a custom rule is necessary extends a class of **SquidCheck\<Grammar\>** and override the following methods:
 
