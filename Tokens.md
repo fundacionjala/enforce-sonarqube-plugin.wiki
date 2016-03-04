@@ -3,7 +3,7 @@ The tokens represent terminal nodes. To create custom tokens is necessary to imp
 ## Apex tokens
 They are grouped as follows:
 
-_Keyword of Apex language._
+* _Keyword of Apex language._
 ``` java
 public enum ApexKeyword implements TokenType {
 
@@ -25,7 +25,7 @@ public enum ApexKeyword implements TokenType {
 }
 ```
 
-_All Apex punctuators._
+* _All Apex punctuators._
 ``` java
 public enum ApexPunctuator implements TokenType {
 
@@ -48,7 +48,7 @@ public enum ApexPunctuator implements TokenType {
     ...
 }
 ```
-_And the Apex own token type._
+* _And the Apex own token type._
 ``` java
 public enum ApexTokenType implements TokenType {
 
