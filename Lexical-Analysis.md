@@ -1,5 +1,24 @@
 Generates a list of [tokens](https://github.com/fundacionjala/enforce-sonarqube-plugin/wiki/Tokens) from a file.
+## Implement unit test
+To implement lexer analysis test first getting the result tokens by a String or File. Then analyze whether tokens contains the specific token with **LexerMatchers.hasToken** method.
 
+``` java
+import static com.sonar.sslr.test.lexer.LexerMatchers.hasToken;
+import static org.hamcrest.Matchers.not;
+...
+    @Test
+    public void testVerifiesTokensOfTheHeadOfAClass() {
+        Lexer lexer = ApexLexer.create(new ApexConfiguration(Charsets.UTF_8));
+        List<Token> tokens = lexer.lex("public class Book { }");
+        assertThat(tokens, hasToken("public", ApexKeyword.PUBLIC));
+        assertThat(tokens, hasToken("class", ApexKeyword.CLASS));
+        assertThat(tokens, hasToken("Book", GenericTokenType.IDENTIFIER));
+        assertThat(tokens, hasToken("{", ApexPunctuator.LBRACE));
+        assertThat(tokens, hasToken("}", ApexPunctuator.RBRACE));
+        assertThat(tokens, not(hasToken("extends", ApexKeyword.EXTENDS)));
+        assertThat(tokens, not(hasToken("implements", ApexKeyword.IMPLEMENTS)));
+    }
+```
 ## How to define a lexer
 To create a lexer is necessary a **Lexer.Build** instance and define its channels.
 ``` java
