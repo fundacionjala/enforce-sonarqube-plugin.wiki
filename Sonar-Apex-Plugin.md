@@ -1,0 +1,1 @@
+Represents to implementation of sonarqube plugin for Apex language.
