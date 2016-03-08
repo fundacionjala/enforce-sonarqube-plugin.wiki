@@ -1,0 +1,1 @@
+Represents to Static source analyzer, which provides an [AST](https://github.com/fundacionjala/enforce-sonarqube-plugin/wiki/Abstract-Syntax-Tree) by [Lexical](https://github.com/fundacionjala/enforce-sonarqube-plugin/wiki/Lexical-Analysis) and [Semantic](https://github.com/fundacionjala/enforce-sonarqube-plugin/wiki/Semantic-Analysis) analysis.
