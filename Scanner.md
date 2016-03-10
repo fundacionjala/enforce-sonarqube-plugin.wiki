@@ -32,9 +32,9 @@ public static AstScanner<Grammar> create(ApexConfiguration config, SquidAstVisit
     AstScanner.Builder<Grammar> builder = AstScanner.<Grammar>builder(context).setBaseParser(parser);
 }
 ```
-To define **SquidAstVisitors** should create a [SourceCodeBuilderVisitor](https://github.com/fundacionjala/enforce-sonarqube-plugin/wiki/Source-Code-Builder-Visitor) instance. Use **withSquidAstVisitor** method to add the visitor.
+To define **SquidAstVisitors** should create a `SquidAstVisitor` instance. Use **withSquidAstVisitor** method to add the visitor.
 ``` java
-builder.withSquidAstVisitor(sourceCodeBuilderVisitorInstance);
+builder.withSquidAstVisitor(squidAstVisitorInstance);
 ```
 **Metrics** are defined by the following methods:
 ``` java
