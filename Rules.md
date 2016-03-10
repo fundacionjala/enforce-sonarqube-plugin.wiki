@@ -1,4 +1,7 @@
-The rules represent nonterminal nodes. To create custom rules is necessary to implement **GrammarRuleKey** interface.
+The rules represent nonterminal nodes or recursion expressions.
+
+## Implements custom rules
+To create custom rules is necessary to implement **GrammarRuleKey** interface.
 ``` java
 public enum ApexGrammarRuleKey implements GrammarRuleKey {
 
@@ -19,3 +22,6 @@ public enum ApexGrammarRuleKey implements GrammarRuleKey {
     ...
 }
 ```
+
+## Current rules of Apex
+In this section you will find the [current rules Apex](http://fundacionjala.github.io/enforce-sonarqube-plugin/).
