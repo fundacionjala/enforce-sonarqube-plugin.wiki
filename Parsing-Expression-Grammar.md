@@ -65,7 +65,7 @@ The following comparative table shows how to express grammar formal with **Lexer
 | Operation | Grammar formal | LexerfulGrammarBuilder |
 | ----------| :------------: | :--------------------: |
 | sequence | e1 e2 | is(...) |
-| choice | e1|e2 | firstOf(...) |
+| choice | e1/e2 | firstOf(...) |
 | zero-or-more |  e* | zeroOrMore(...) |
 | one-or-more | e+ | oneOrMore(...) |
 | optional | e? | optional(...) |
