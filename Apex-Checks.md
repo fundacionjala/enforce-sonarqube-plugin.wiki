@@ -61,7 +61,7 @@ public void visitNode(AstNode astNode) {
 
 To define rules for checks it is necessary to create a json file with CHECK_KEY as name with .json extension
 
-
+![Html descripcion page](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/json-directory.png)
 
 For example CHECK_KEY = "A1002", then file name would be "A1002.json",
 this file should have the following schema:
