@@ -58,9 +58,11 @@ public void visitNode(AstNode astNode) {
 }
 ```
 ## Defines rules for checks
-To define rules for checks it is necessary to create a json file with CHECK_KEY as name with .json extension in the same directory were .hmtl rule descriptions are beeing created. 
-"/src/main/resources/org/sonar/l10n/apex/rules/apex"
-for example CHECK_KEY = "A1002", then file name would be "A1002.json".
+
+To define rules for checks it is necessary to create a json file with CHECK_KEY as name with .json extension in the same directory were .hmtl rule descriptions are beeing created 
+"/src/main/resources/org/sonar/l10n/apex/rules/apex".
+
+For example CHECK_KEY = "A1002", then file name would be "A1002.json"
 file should have the following schema:
 ``` json
 {
@@ -78,11 +80,11 @@ file should have the following schema:
   "defaultSeverity": "Major"
 }
 ```
-> **status** check status, these values can be 'ready', 'deprecated', 'beta'. 
-> **sqaleSubCharacteristic** Specifies the type of sub characteristic that Squale method used. For more information go to [this page](http://www.sonarqube.org/sqale-the-ultimate-quality-model-to-assess-technical-debt/)
+> **status** this parameter can be 'ready', 'deprecated', 'beta'. 
+> **sqaleSubCharacteristic** Specifies the type of sub characteristic that Squale method used. For more information go to [this page].(http://www.sonarqube.org/sqale-the-ultimate-quality-model-to-assess-technical-debt/)
 > **constantCost** is the estimated time to solve this issue expressed in minutes.
-> **tags** is to classify checks and then filter them in sonar using them the list of available tags are [here](http://docs.sonarqube.org/display/SONAR/Tags)
-> **defaultSeverity** can be 'Blocker', 'Critical', 'Major', 'Minor', 'Info'
+> **tags** is to classify checks and then filter them in sonar using them it may have more than one tag separated by comma, the list of available tags are [here].(http://docs.sonarqube.org/display/SONAR/Tags)
+> **defaultSeverity** this parameter can be 'Blocker', 'Critical', 'Major', 'Minor', 'Info'.
 
 ``` java
 @Rule(key = MethodNameCheck.CHECK_KEY)
