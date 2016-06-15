@@ -58,6 +58,23 @@ public void visitNode(AstNode astNode) {
 }
 ```
 ## Defines rules for checks
+To define rules for checks it is necessary to create a json file with rule key as name with .json extension in the same directory were .hmtl rule descriptions are beeing created.
+``` json
+{
+  "title": "\"assert\" should only be used with boolean variables",
+  "status": "ready",
+  "remediation": {
+    "func": "Constant\/Issue",
+    "constantCost": "5min"
+  },
+  "sqaleSubCharac": "INSTRUCTION_RELIABILITY",
+  "tags": [
+    "suspicious",
+    "cert"
+  ],
+  "defaultSeverity": "Major"
+}
+
 ``` java
 @Rule(key = MethodNameCheck.CHECK_KEY)
 public class MethodNameCheck extends SquidCheck<Grammar> {
