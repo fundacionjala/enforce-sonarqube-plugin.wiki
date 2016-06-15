@@ -74,6 +74,7 @@ To define rules for checks it is necessary to create a json file with rule key a
   ],
   "defaultSeverity": "Major"
 }
+```
 
 ``` java
 @Rule(key = MethodNameCheck.CHECK_KEY)
