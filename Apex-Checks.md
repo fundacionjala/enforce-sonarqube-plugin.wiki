@@ -58,16 +58,19 @@ public void visitNode(AstNode astNode) {
 }
 ```
 ## Defines rules for checks
-To define rules for checks it is necessary to create a json file with rule key as name with .json extension in the same directory were .hmtl rule descriptions are beeing created.
+To define rules for checks it is necessary to create a json file with CHECK_KEY as name with .json extension in the same directory were .hmtl rule descriptions are beeing created. 
+"/src/main/resources/org/sonar/l10n/apex/rules/apex"
+for example CHECK_KEY = "A1002", then file name would be "A1002.json".
+file should have the following schema:
 ``` json
 {
-  "title": "\"assert\" should only be used with boolean variables",
+  "title": "here goes the title",
   "status": "ready",
   "remediation": {
     "func": "Constant\/Issue",
     "constantCost": "5min"
   },
-  "sqaleSubCharac": "INSTRUCTION_RELIABILITY",
+  "sqaleSubCharacteristic": "INSTRUCTION_RELIABILITY",
   "tags": [
     "suspicious",
     "cert"
@@ -75,18 +78,17 @@ To define rules for checks it is necessary to create a json file with rule key a
   "defaultSeverity": "Major"
 }
 ```
+> **status** check status, these values can be 'ready', 'deprecated', 'beta'. 
+> **sqaleSubCharacteristic** Specifies the type of sub characteristic that Squale method used. For more information go to [this page](http://www.sonarqube.org/sqale-the-ultimate-quality-model-to-assess-technical-debt/)
+> **constantCost** is the estimated time to solve this issue expressed in minutes.
+> **tags** is to classify checks and then filter them in sonar using them the list of available tags are [here](http://docs.sonarqube.org/display/SONAR/Tags)
+> **defaultSeverity** can be 'Blocker', 'Critical', 'Major', 'Minor', 'Info'
 
 ``` java
 @Rule(key = MethodNameCheck.CHECK_KEY)
 public class MethodNameCheck extends SquidCheck<Grammar> {
 ```
-> **@Rule** Specifies the rule data such as: key, priority and tags.
-
-> **@SqaleSubCharacteristic** Specifies the type of characteristic that Squale method used.
-
-> **@SqaleConstantRemediation** Specifies the solution's time of the error.
-
-> **@ActivatedByDefault** Specifies if the rules is activated when running sonarqube.
+> **@Rule** Specifies the rule data from a json file.
 
 ## Defines html description page
 The html description should be named the same as the key of the rule.
