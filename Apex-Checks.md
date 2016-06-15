@@ -57,16 +57,9 @@ public void visitNode(AstNode astNode) {
     }
 }
 ```
-## Defines annotations
+## Defines rules for checks
 ``` java
-@Rule(
-    key = MethodNameCheck.CHECK_KEY,
-    priority = Priority.MINOR,
-    tags = Tags.CONVENTION
-)
-@SqaleSubCharacteristic(RulesDefinition.SubCharacteristics.READABILITY)
-@SqaleConstantRemediation("1min")
-@ActivatedByDefault
+@Rule(key = MethodNameCheck.CHECK_KEY)
 public class MethodNameCheck extends SquidCheck<Grammar> {
 ```
 > **@Rule** Specifies the rule data such as: key, priority and tags.
@@ -76,16 +69,6 @@ public class MethodNameCheck extends SquidCheck<Grammar> {
 > **@SqaleConstantRemediation** Specifies the solution's time of the error.
 
 > **@ActivatedByDefault** Specifies if the rules is activated when running sonarqube.
-
-## Add rule name to resource bundle
-
-In this file, add the rule name using the value you put under "key", using the following format: 
-
-* `rule.<repository>.<key>.name`
-
-For example, using the properties of the project, resource for the rule with key _A1010_ should look like this:
-
-* `rule.apex.A1010.name = ID's should not be hard-coded in variables.`
 
 ## Defines html description page
 The html description should be named the same as the key of the rule.
