@@ -79,8 +79,6 @@ public class MethodNameCheck extends SquidCheck<Grammar> {
 
 ## Add rule name to resource bundle
 
-To define the name of the rule, it needs to be added to the project's default resource bundle file, which can be found in _src/main/resources/org/sonar/l10n/apex.properties_.
-
 In this file, add the rule name using the value you put under "key", using the following format: 
 
 * `rule.<repository>.<key>.name`
