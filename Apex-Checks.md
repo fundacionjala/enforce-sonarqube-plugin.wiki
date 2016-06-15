@@ -57,9 +57,9 @@ public void visitNode(AstNode astNode) {
     }
 }
 ```
-## Defines rules for checks
+## Defines settings for checks
 
-To define rules for checks it is necessary to create a json file with CHECK_KEY as name with .json extension
+To define settings for checks it is necessary to create a json file with CHECK_KEY as name with .json extension
 
 ![Html descripcion page](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/json-directory.png)
 
