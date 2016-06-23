@@ -8,22 +8,48 @@ The plug-in enables analysis of Apex source code with SonarQube.
 > Note: It's recommended to compile apex plug-in from a **stable release** or the **develop** branch
 
 1. Install SonarQube Server 
-> 1. [Download](http://www.sonarqube.org/downloads/) and unzip the SonarQube distribution (let's say in "C:\sonarqube" for windows or "/etc/sonarqube/" for linux)
-> 2. Start the SonarQube server:
+   * [Download](http://www.sonarqube.org/downloads/) and unzip the SonarQube distribution (let's say in "C:\sonarqube" for windows or "/etc/sonarqube/" for linux)
+   * Start the SonarQube server:
 
 
 2. Install [SonarQube scanner](https://sonarsource.bintray.com/Distribution/sonar-scanner-cli/sonar-scanner-2.6.1.zip) and configure sonar-runner as an enviroment variable
-  > * For linux use go to /etc/profile file, and add at the end of the file this code 
+   * For linux use go to /etc/profile file, and add at the end of the file this code 
 
      > export SONAR_RUNNER_HOME=.../sonar-scanner-2.5.1
 
      > export PATH=$PATH:$SONAR_RUNNER_HOME/bin.
 
-  > * For windows use [these](http://www.computerhope.com/issues/ch000549.htm) steps using sonar scanner path and its bin folder as well.
+   * For windows use [these](http://www.computerhope.com/issues/ch000549.htm) steps using sonar scanner path and its bin folder as well.
 
-3. Install Apex Plug-in: to do this copy and paste plugin s
+3. Install Apex Plug-in: to do this copy and paste plugin snapshot.jar into "../sonarqube/extensions/plugins".
 
-4. Create a sonar-project.properties file at the root of your project (a sample project, available on GitHub).
+4. Create a sonar-project.properties file at the root of your project
+
+    \# must be unique in a given SonarQube instance
+
+         sonar.projectKey=my:project
+
+    \# this is the name displayed in the SonarQube UI
+
+         sonar.projectName=My project
+  
+         sonar.projectVersion=1.0
+ 
+    \# specifies the language for analysis
+       
+         sonar.language=apex
+
+    \# Path is relative to the sonar-project.properties file. Replace "\" by "/" on Windows.
+
+    \# For this plugin in sources you should write the name of the folder that contains apex classes
+
+    \# it is called often "classes".
+
+         sonar.sources=classes
+
+    \# modules is for sources main module "src"
+
+         sonar.modules=src
 
 5. Run sonar-runner command from the project root dir.
 
