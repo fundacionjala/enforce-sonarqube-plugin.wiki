@@ -15,9 +15,8 @@ The plug-in enables analysis of Apex source code with SonarQube.
 2. Install [SonarQube scanner](https://sonarsource.bintray.com/Distribution/sonar-scanner-cli/sonar-scanner-2.6.1.zip) and configure sonar-runner as an enviroment variable
    * For linux use go to /etc/profile file, and add at the end of the file this code 
 
-     > export SONAR_RUNNER_HOME=.../sonar-scanner-2.5.1
-
-     > export PATH=$PATH:$SONAR_RUNNER_HOME/bin.
+               export SONAR_RUNNER_HOME=.../sonar-scanner-2.5.1
+               export PATH=$PATH:$SONAR_RUNNER_HOME/bin.
 
    * For windows use [these](http://www.computerhope.com/issues/ch000549.htm) steps using sonar scanner path and its bin folder as well.
 
@@ -25,31 +24,22 @@ The plug-in enables analysis of Apex source code with SonarQube.
 
 4. Create a sonar-project.properties file at the root of your project
 
-    \# must be unique in a given SonarQube instance
+           sonar.projectKey=my:project
+           sonar.projectName=My project
+           sonar.projectVersion=1.0
+           sonar.language=apex
+           sonar.sources=classes
+           sonar.modules=src
 
-         sonar.projectKey=my:project
+      > **sonar.projectKey**: must be unique in a given SonarQube instance
 
-    \# this is the name displayed in the SonarQube UI
+      > **sonar.projectName**: this is the name displayed in the SonarQube UI
 
-         sonar.projectName=My project
-  
-         sonar.projectVersion=1.0
- 
-    \# specifies the language for analysis
-       
-         sonar.language=apex
+      > **sonar.language**: specifies the language for analysis
 
-    \# Path is relative to the sonar-project.properties file. Replace "\" by "/" on Windows.
+      > **sonar.sources**: the name of the folder that contains apex classes it is called often "classes".
 
-    \# For this plugin in sources you should write the name of the folder that contains apex classes
-
-    \# it is called often "classes".
-
-         sonar.sources=classes
-
-    \# modules is for sources main module "src"
-
-         sonar.modules=src
+      > **sonar.modules**: modules is for sources main module "src"
 
 5. Run sonar-runner command from the project root dir.
 
