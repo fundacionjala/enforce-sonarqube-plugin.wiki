@@ -9,10 +9,7 @@ The plug-in enables analysis of Apex source code with SonarQube.
 
 1. Install SonarQube Server 
    * [Download](http://www.sonarqube.org/downloads/) and unzip the SonarQube distribution (let's say in "C:\sonarqube" for windows or "/etc/sonarqube/" for linux)
-   * Start the SonarQube server:
-
-        ![starting SonarQube server](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/starting-sonarQube.png)
-
+  
 2. Install [SonarQube scanner](https://sonarsource.bintray.com/Distribution/sonar-scanner-cli/sonar-scanner-2.6.1.zip) and configure sonar-runner as an enviroment variable
    * For linux use go to /etc/profile file, and add at the end of the file this code 
 
@@ -21,7 +18,11 @@ The plug-in enables analysis of Apex source code with SonarQube.
 
    * For windows use [these](http://www.computerhope.com/issues/ch000549.htm) steps using sonar scanner path and its bin folder as well.
 
-3. Install Apex Plug-in: to do this copy and paste plugin snapshot.jar into "../sonarqube/extensions/plugins".
+3. Install Apex Plug-in: to do this copy and paste plugin [apex-plugin.jar](https://bintray.com/fundacionjala/enforce/download_file?file_path=apex-plugin-1.0b45.jar) into "../sonarqube/extensions/plugins".
+   
+ * Start the SonarQube server:
+
+        ![starting SonarQube server](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/starting-sonarQube.png)
 
 4. Create a sonar-project.properties file at the root of your project
 
