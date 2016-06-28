@@ -18,7 +18,7 @@ The plug-in enables analysis of Apex source code with SonarQube.
 
    * For windows use [these](http://www.computerhope.com/issues/ch000549.htm) steps using sonar scanner path and its bin folder as well.
 
-3. Install Apex Plug-in: to do this copy and paste plugin [apex-plugin.jar](https://bintray.com/fundacionjala/enforce/download_file?file_path=apex-plugin-1.0b45.jar) into "../sonarqube/extensions/plugins".
+3. Install Apex Plug-in: to do this copy and paste plugin apex-plugin.jar [from here](https://bintray.com/fundacionjala/enforce/enforce-sonar-plugin/view) into "../sonarqube/extensions/plugins".
    
  * Start the SonarQube server:
 
