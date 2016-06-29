@@ -24,6 +24,8 @@ The plug-in enables analysis of Apex source code with SonarQube.
 
         ![starting SonarQube server](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/starting-sonarQube.png)
 
+3.1 Log in as administrator: generally initial credentials are admin admin, once there go to Rules select Apex in the left panel, then look for an option called Bulk Change 
+
 4. Create a sonar-project.properties file at the root of your project
 
            sonar.projectKey=my:project
