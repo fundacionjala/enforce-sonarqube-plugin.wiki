@@ -41,7 +41,7 @@ The plug-in enables analysis of Apex source code with SonarQube.
 ![write apex](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/write-the-languaje.png)
 
 ###Scanning projects.
-4. Create a sonar-project.properties file at the root of your project
+1. Create a sonar-project.properties file at the root of your project
 
            sonar.projectKey=my:project
            sonar.projectName=My project
@@ -57,9 +57,9 @@ The plug-in enables analysis of Apex source code with SonarQube.
 
       > **sonar.sources**: this "dot" indicates to sonnar scanner to scan all files from the current level of directories, this is, all files that have an extension ".cls". This extension is defined by plugin scanner.
 
-5. Run sonar-runner command from the project root dir.
+2. Run sonar-runner command from the project root dir.
 
-6. Follow the link provided at the end of the analysis to browse your project's quality in SonarQube UI.
+3. Follow the link provided at the end of the analysis to browse your project's quality in SonarQube UI.
 ![project analysis result](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/project-in-sonarqube-ui.png)
 ---
 # Enforce plug-in for developers.
