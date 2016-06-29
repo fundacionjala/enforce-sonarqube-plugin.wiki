@@ -5,8 +5,6 @@ The plug-in enables analysis of Apex source code with SonarQube.
 
 ## Steps to Analyze a Apex Project
 
-> Note: It's recommended to compile apex plug-in from a **stable release** or the **develop** branch
-
 1. Install SonarQube Server 
    * [Download](http://www.sonarqube.org/downloads/) and unzip the SonarQube distribution (let's say in "C:\sonarqube" for windows or "/etc/sonarqube/" for linux)
   
@@ -18,22 +16,38 @@ The plug-in enables analysis of Apex source code with SonarQube.
 
    * For windows use [these](http://www.computerhope.com/issues/ch000549.htm) steps using sonar scanner path and its bin folder as well.
 
-3. Install Apex Plug-in: to do this copy and paste plugin apex-plugin.jar [from here](https://bintray.com/fundacionjala/enforce/enforce-sonar-plugin/view) into "../sonarqube/extensions/plugins".
+3. Install Apex Plug-in: to do this copy and paste plugin apex-plugin.jar [from here](https://bintray.com/fundacionjala/enforce-sonarqube-plugin/enforce-sonar-plugin/view) into "../sonarqube/extensions/plugins".
    
  * Start the SonarQube server:
 
         ![starting SonarQube server](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/starting-sonarQube.png)
 
-3.1 Log in as administrator: generally initial credentials are admin admin, once there go to Rules select Apex in the left panel, then look for an option called Bulk Change 
+###### Note: These steps must be performed only once after plugin is installed in sonnarqube.
+             3.1 Log in as administrator: generally initial credentials are admin admin.
+![sonar login](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/sonar-login.png)
 
+             3.2 go to Rules tab.
+![rules tab](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/rules-tab.png)
+
+             3.3 select Apex in languages in the left panel.
+![select apex language](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/select-    apex-language.png)
+
+             3.4 then click on Bulk Change.
+
+             3.5 click on activate in.
+![select Bulk Change](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/select-bulk-change.png)
+
+             3.6 write Apex and click on apply. 
+![write apex](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/write-the-languaje.png)
+
+###Scanning projects.
 4. Create a sonar-project.properties file at the root of your project
 
            sonar.projectKey=my:project
            sonar.projectName=My project
            sonar.projectVersion=1.0
            sonar.language=apex
-           sonar.sources=classes
-           sonar.modules=src
+           sonar.sources=.
 
       > **sonar.projectKey**: must be unique in a given SonarQube instance
 
@@ -41,14 +55,12 @@ The plug-in enables analysis of Apex source code with SonarQube.
 
       > **sonar.language**: specifies the language for analysis
 
-      > **sonar.sources**: the name of the folder that contains apex classes it is called often "classes".
-
-      > **sonar.modules**: modules is for sources main module "src"
+      > **sonar.sources**: this "dot" indicates to sonnar scanner to scan all files from the current level of directories, this is, all files that have an extension ".cls". This extension is defined by plugin scanner.
 
 5. Run sonar-runner command from the project root dir.
 
-6. Follow the link provided at the end of the analysis to browse your project's quality in SonarQube UI (see: [Browsing SonarQube](http://docs.sonarqube.org/display/SONAR/Browsing+SonarQube)).
-
+6. Follow the link provided at the end of the analysis to browse your project's quality in SonarQube UI.
+![project analysis result](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/project-in-sonarqube-ui.png)
 ---
 # Enforce plug-in for developers.
 
