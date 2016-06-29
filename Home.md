@@ -30,7 +30,7 @@ The plug-in enables analysis of Apex source code with SonarQube.
 ![rules tab](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/rules-tab.png)
 
              3.3 select Apex in languages in the left panel.
-![select apex language](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/select-    apex-language.png)
+![select apex language](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/select-apex-language.png)
 
              3.4 then click on Bulk Change.
 
