@@ -23,21 +23,21 @@ The plug-in enables analysis of Apex source code with SonarQube.
         ![starting SonarQube server](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/starting-sonarQube.png)
 
 ###### Note: These steps must be performed only once after plugin is installed in sonnarqube.
-          3.1 Log in as administrator: use admin as login and admin as password.
+        3.1 Log in as administrator: use admin as login and admin as password.
 ![sonar login](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/sonar-login.png)
 
-          3.2 go to Rules tab.
+        3.2 go to Rules tab.
 ![rules tab](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/rules-tab.png)
 
-          3.3 select Apex in languages in the left panel.
+        3.3 select Apex in languages in the left panel.
 ![select apex language](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/select-apex-language.png)
 
-          3.4 then click on Bulk Change.
+        3.4 then click on Bulk Change.
 
-          3.5 click on activate in.
+        3.5 click on activate in.
 ![select Bulk Change](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/select-bulk-change.png)
 
-          3.6 write Apex and click on apply. 
+        3.6 write Apex and click on apply. 
 ![write apex](https://github.com/fundacionjala/enforce-sonarqube-plugin/blob/gh-pages/img/write-the-languaje.png)
 
 ###Scanning projects.
